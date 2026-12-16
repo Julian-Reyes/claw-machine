@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claw Party carnival</title>
+<meta name="claude:search" content="Landing page design for a claw machine rental business that brings arcade claw machines to kids' parties, weddings and events. Bright, playful carnival style with a sunny yellow hero, a cherry-red illustrated claw machine full of plush toys, event cards, steps, sample packages, FAQ and a booking form.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--sun:#ffd23f;--cherry:#e8333c;--cherry-d:#b8212a;--sky:#3fb6f0;--pink:#ff8fc2;--grape:#7c5cf0;--ink:#1d1a3a;--paper:#fff;--soft:#fff6d6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;line-height:1.05;margin:0;font-weight:700}
+h1{font-size:clamp(40px,6vw,68px)}
+h2{font-size:clamp(32px,4.2vw,48px)}
+h3{font-size:24px;font-weight:600}
+p{margin:0}
+a{color:inherit}
+img,svg{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;font:700 18px Fredoka,sans-serif;text-decoration:none;border:3px solid var(--ink);background:var(--cherry);color:#fff;box-shadow:0 5px 0 var(--ink);transition:transform .15s,box-shadow .15s;cursor:pointer}
+.btn:hover{transform:translateY(2px);box-shadow:0 3px 0 var(--ink)}
+.btn.alt{background:#fff;color:var(--ink)}
+:focus-visible{outline:3px solid var(--grape);outline-offset:3px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:var(--sun);border-bottom:3px solid var(--ink)}
+nav .wrap{display:flex;align-items:center;gap:24px;padding:12px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;font:700 24px Fredoka,sans-serif;text-decoration:none;margin-right:auto}
+.logo svg{width:38px;height:38px}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-weight:700}
+nav ul a{text-decoration:none}
+nav ul a:hover{color:var(--cherry)}
+nav .btn{min-height:44px;font-size:16px;padding:0 20px}
+@media(max-width:860px){nav ul{display:none}}
+
+/* hero */
+.hero{background:var(--sun);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero p.lead{font-size:clamp(18px,1.8vw,21px);margin:22px 0 32px;max-width:34em}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px;padding:0;list-style:none}
+.chips li{background:#fff;border:2px solid var(--ink);border-radius:999px;padding:6px 14px;font-weight:700;font-size:15px}
+.stage{position:relative;display:grid;place-items:center}
+.stage .disc{position:absolute;width:92%;aspect-ratio:1;border-radius:50%;background:var(--sky);border:3px solid var(--ink)}
+.stage .machine{position:relative;width:min(100%,430px)}
+.confetti{position:absolute;inset:0;pointer-events:none}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.stage{order:-1}.stage .machine{width:min(78%,360px)}}
+#claw{transform-origin:244px 138px;animation:swing 3.4s ease-in-out infinite}
+@keyframes swing{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+@media(prefers-reduced-motion:reduce){#claw{animation:none}html{scroll-behavior:auto}}
+
+/* events */
+.intro{max-width:640px;margin-bottom:44px}
+.intro p{margin-top:14px;font-size:18px}
+.events{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.ev{border:3px solid var(--ink);border-radius:28px;padding:26px 24px 28px;box-shadow:0 7px 0 var(--ink);display:flex;flex-direction:column;gap:12px}
+.ev svg{width:72px;height:72px}
+.ev:nth-child(1){background:var(--pink)}
+.ev:nth-child(2){background:#fff}
+.ev:nth-child(3){background:var(--sky)}
+.ev:nth-child(4){background:var(--sun)}
+.ev ul{margin:4px 0 0;padding-left:20px;font-weight:600}
+@media(max-width:1000px){.events{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.events{grid-template-columns:1fr}}
+
+/* steps */
+.how{background:var(--sky)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;list-style:none;padding:0;margin:0;position:relative}
+.steps::before{content:"";position:absolute;top:58px;left:12%;right:12%;border-top:4px dashed var(--ink)}
+.steps li{position:relative;text-align:center}
+.steps .ic{width:116px;height:116px;margin:0 auto 18px;border-radius:50%;background:#fff;border:3px solid var(--ink);display:grid;place-items:center;box-shadow:0 6px 0 var(--ink)}
+.steps .ic svg{width:64px;height:64px}
+.steps p{margin-top:8px;max-width:22em;margin-inline:auto}
+@media(max-width:820px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:40px}.steps::before{display:none}}
+@media(max-width:480px){.steps{grid-template-columns:1fr}}
+
+/* packages */
+.pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:stretch}
+.card{border:3px solid var(--ink);border-radius:30px;padding:32px 28px;background:var(--soft);display:flex;flex-direction:column;gap:14px;box-shadow:0 7px 0 var(--ink)}
+.card.hot{background:var(--cherry);color:#fff;transform:translateY(-10px)}
+.card .price{font:700 56px/1 Fredoka,sans-serif}
+.card .price small{font-size:18px;font-weight:600}
+.card ul{list-style:none;padding:0;margin:4px 0 10px;display:grid;gap:8px}
+.card li{padding-left:30px;position:relative}
+.card li::before{content:"";position:absolute;left:0;top:5px;width:18px;height:18px;border-radius:50%;background:var(--sun);border:2px solid var(--ink)}
+.card .btn{margin-top:auto}
+.card.hot .btn{background:var(--sun);color:var(--ink)}
+.tag{align-self:flex-start;background:var(--sun);color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:3px 12px;font-weight:800;font-size:14px}
+.note{margin-top:28px;font-size:14px;opacity:.75}
+@media(max-width:900px){.pk{grid-template-columns:1fr;max-width:520px}.card.hot{transform:none}}
+
+/* faq */
+.faq{background:var(--soft)}
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px}
+details{background:#fff;border:3px solid var(--ink);border-radius:20px;margin-bottom:14px;padding:4px 22px}
+summary{cursor:pointer;font:600 20px Fredoka,sans-serif;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";font-size:26px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{padding-bottom:18px}
+@media(max-width:820px){.faq .wrap{grid-template-columns:1fr;gap:24px}}
+
+/* book */
+.book{background:var(--cherry);color:#fff}
+.book .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px;align-items:center}
+.book p.lead{font-size:19px;margin-top:16px}
+.contact{margin-top:28px;display:grid;gap:6px;font-weight:700;font-size:18px}
+form{background:#fff;color:var(--ink);border:3px solid var(--ink);border-radius:30px;padding:30px;box-shadow:0 8px 0 var(--ink);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+label{display:grid;gap:6px;font-weight:700;font-size:15px}
+label.full{grid-column:1/-1}
+input,select,textarea{font:16px Nunito,sans-serif;padding:12px 14px;border:2px solid var(--ink);border-radius:14px;background:#fff;color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:96px;resize:vertical}
+form .btn{grid-column:1/-1}
+#msg{grid-column:1/-1;font-weight:700;color:var(--cherry-d);min-height:1.5em}
+@media(max-width:820px){.book .wrap{grid-template-columns:1fr}}
+@media(max-width:480px){form{grid-template-columns:1fr;padding:22px}}
+
+footer{background:var(--ink);color:#fff}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px 48px;justify-content:space-between;align-items:center}
+footer .logo{margin:0}
+footer ul{display:flex;flex-wrap:wrap;gap:20px;list-style:none;padding:0;margin:0}
+footer a{text-decoration:none;opacity:.85}
+footer small{opacity:.6;flex-basis:100%}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-balloon" viewBox="0 0 64 64"><path d="M32 6c10 0 17 8 17 18 0 11-9 20-17 20S15 35 15 24C15 14 22 6 32 6z" fill="#e8333c" stroke="#1d1a3a" stroke-width="3"/><path d="M24 15c-3 3-4 7-3 11" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".6"/><path d="M29 44h6l-3 5z" fill="#1d1a3a"/><path d="M32 49c-4 4 4 7 0 12" stroke="#1d1a3a" stroke-width="2.5" fill="none" stroke-linecap="round"/></symbol>
+  <symbol id="i-rings" viewBox="0 0 64 64"><circle cx="24" cy="38" r="15" fill="none" stroke="#1d1a3a" stroke-width="7"/><circle cx="24" cy="38" r="15" fill="none" stroke="#ffd23f" stroke-width="3.5"/><circle cx="40" cy="38" r="15" fill="none" stroke="#1d1a3a" stroke-width="7"/><circle cx="40" cy="38" r="15" fill="none" stroke="#ffd23f" stroke-width="3.5"/><path d="M40 8l7 7-7 8-7-8z" fill="#3fb6f0" stroke="#1d1a3a" stroke-width="2.5" stroke-linejoin="round"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 64 64"><rect x="10" y="26" width="44" height="30" rx="4" fill="#fff" stroke="#1d1a3a" stroke-width="3"/><rect x="7" y="18" width="50" height="11" rx="3" fill="#ff8fc2" stroke="#1d1a3a" stroke-width="3"/><rect x="28" y="18" width="8" height="38" fill="#e8333c" stroke="#1d1a3a" stroke-width="2.5"/><path d="M32 18c-6-10-16-8-13-2 2 3 8 2 13 2zM32 18c6-10 16-8 13-2-2 3-8 2-13 2z" fill="#e8333c" stroke="#1d1a3a" stroke-width="2.5" stroke-linejoin="round"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 64 64"><path d="M14 8v50" stroke="#1d1a3a" stroke-width="4" stroke-linecap="round"/><path d="M16 10h34l-8 10 8 10H16z" fill="#e8333c" stroke="#1d1a3a" stroke-width="3" stroke-linejoin="round"/><circle cx="29" cy="20" r="4" fill="#fff"/><path d="M6 58h20" stroke="#1d1a3a" stroke-width="4" stroke-linecap="round"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 64 64"><rect x="8" y="13" width="48" height="43" rx="7" fill="#fff" stroke="#1d1a3a" stroke-width="3"/><path d="M8 20a7 7 0 0 1 7-7h34a7 7 0 0 1 7 7v7H8z" fill="#e8333c" stroke="#1d1a3a" stroke-width="3"/><path d="M20 7v11M44 7v11" stroke="#1d1a3a" stroke-width="4" stroke-linecap="round"/><path d="M22 41l7 6 13-13" stroke="#3fb6f0" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 64 64"><rect x="4" y="16" width="34" height="28" rx="4" fill="#ffd23f" stroke="#1d1a3a" stroke-width="3"/><path d="M38 24h11l9 10v10H38z" fill="#e8333c" stroke="#1d1a3a" stroke-width="3" stroke-linejoin="round"/><path d="M42 28h6l5 6H42z" fill="#fff"/><circle cx="16" cy="47" r="6" fill="#1d1a3a"/><circle cx="48" cy="47" r="6" fill="#1d1a3a"/><circle cx="16" cy="47" r="2" fill="#fff"/><circle cx="48" cy="47" r="2" fill="#fff"/></symbol>
+  <symbol id="i-joy" viewBox="0 0 64 64"><path d="M8 48l6-10h36l6 10z" fill="#ffd23f" stroke="#1d1a3a" stroke-width="3" stroke-linejoin="round"/><rect x="8" y="48" width="48" height="8" rx="2" fill="#e8333c" stroke="#1d1a3a" stroke-width="3"/><path d="M27 42l-4-24" stroke="#1d1a3a" stroke-width="5" stroke-linecap="round"/><circle cx="22" cy="15" r="8" fill="#e8333c" stroke="#1d1a3a" stroke-width="3"/><ellipse cx="44" cy="42" rx="6" ry="3" fill="#3fb6f0" stroke="#1d1a3a" stroke-width="2.5"/></symbol>
+  <symbol id="i-bear" viewBox="0 0 64 64"><circle cx="16" cy="18" r="8" fill="#c98b52" stroke="#1d1a3a" stroke-width="3"/><circle cx="48" cy="18" r="8" fill="#c98b52" stroke="#1d1a3a" stroke-width="3"/><circle cx="32" cy="34" r="20" fill="#c98b52" stroke="#1d1a3a" stroke-width="3"/><ellipse cx="32" cy="41" rx="9" ry="7" fill="#f1d2b0"/><circle cx="25" cy="31" r="2.5" fill="#1d1a3a"/><circle cx="39" cy="31" r="2.5" fill="#1d1a3a"/><circle cx="32" cy="38" r="3" fill="#1d1a3a"/><path d="M28 44q4 3 8 0" stroke="#1d1a3a" stroke-width="2" fill="none" stroke-linecap="round"/></symbol>
+</svg>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top"><svg aria-hidden="true"><use href="#i-bear"/></svg>Claw Party Co.</a>
+    <ul>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#packages">Packages</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a class="btn" href="#book">Book a machine</a>
+  </div>
+</nav>
+
+<header class="hero band" id="top">
+  <svg class="confetti" viewBox="0 0 1200 700" preserveAspectRatio="none" aria-hidden="true">
+    <rect x="80" y="80" width="22" height="10" rx="4" fill="#e8333c" transform="rotate(30 80 80)"/>
+    <circle cx="560" cy="60" r="8" fill="#3fb6f0"/>
+    <rect x="470" y="620" width="24" height="10" rx="4" fill="#7c5cf0" transform="rotate(-25 470 620)"/>
+    <circle cx="40" cy="520" r="10" fill="#fff"/>
+    <rect x="1130" y="110" width="22" height="10" rx="4" fill="#e8333c" transform="rotate(60 1130 110)"/>
+    <circle cx="1160" cy="600" r="9" fill="#ff8fc2"/>
+    <rect x="620" y="320" width="18" height="8" rx="4" fill="#fff" transform="rotate(15 620 320)"/>
+  </svg>
+  <div class="wrap">
+    <div>
+      <h1>Bring the arcade to your party</h1>
+      <p class="lead">Full-size claw machines delivered, set up and stocked with prizes. Every guest gets a turn, and nobody needs a pocket full of quarters.</p>
+      <div class="ctas">
+        <a class="btn" href="#book">Check your date</a>
+        <a class="btn alt" href="#packages">See packages</a>
+      </div>
+      <ul class="chips">
+        <li>Delivery and setup included</li>
+        <li>Free-play mode</li>
+        <li>Prizes you pick</li>
+      </ul>
+    </div>
+    <div class="stage">
+      <div class="disc"></div>
+      <svg class="machine" viewBox="0 0 420 620" role="img" aria-label="Illustration of a red claw machine filled with plush toys">
+        <defs>
+          <linearGradient id="cab" x1="0" x2="1"><stop offset="0" stop-color="#ff5058"/><stop offset="1" stop-color="#d42830"/></linearGradient>
+          <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eaf8ff"/><stop offset="1" stop-color="#b7e6fc"/></linearGradient>
+          <clipPath id="gl"><rect x="74" y="114" width="272" height="250" rx="6"/></clipPath>
+          <clipPath id="lc"><rect x="50" y="432" width="320" height="160" rx="16"/></clipPath>
+        </defs>
+        <ellipse cx="210" cy="604" rx="175" ry="14" fill="#1d1a3a" opacity=".2"/>
+        <!-- marquee -->
+        <rect x="50" y="18" width="320" height="90" rx="28" fill="url(#cab)" stroke="#1d1a3a" stroke-width="4"/>
+        <rect x="64" y="26" width="292" height="8" rx="4" fill="#fff" opacity=".3"/>
+        <rect x="78" y="40" width="264" height="52" rx="16" fill="#ffd23f" stroke="#1d1a3a" stroke-width="3"/>
+        <text x="210" y="78" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="32" fill="#e8333c">Prize claw</text>
+        <!-- glass -->
+        <rect x="58" y="104" width="304" height="274" fill="url(#cab)" stroke="#1d1a3a" stroke-width="4"/>
+        <rect x="74" y="114" width="272" height="250" rx="6" fill="url(#glass)" stroke="#1d1a3a" stroke-width="3"/>
+        <g clip-path="url(#gl)">
+          <circle cx="96" cy="362" r="22" fill="#ff9a3c" stroke="#1d1a3a" stroke-width="2.5"/>
+          <circle cx="160" cy="364" r="24" fill="#7c5cf0" stroke="#1d1a3a" stroke-width="2.5"/>
+          <circle cx="270" cy="366" r="26" fill="#ff8fc2" stroke="#1d1a3a" stroke-width="2.5"/>
+          <circle cx="330" cy="356" r="22" fill="#3fb6f0" stroke="#1d1a3a" stroke-width="2.5"/>
+          <!-- bear -->
+          <circle cx="104" cy="300" r="10" fill="#c98b52" stroke="#1d1a3a" stroke-width="2.5"/>
+          <circle cx="144" cy="300" r="10" fill="#c98b52" stroke="#1d1a3a" stroke-width="2.5"/>
+          <circle cx="124" cy="322" r="27" fill="#c98b52" stroke="#1d1a3a" stroke-width="2.5"/>
+          <ellipse cx="124" cy="331" rx="11" ry="8" fill="#f1d2b0"/>
+          <circle cx="115" cy="316" r="2.8" fill="#1d1a3a"/><circle cx="133" cy="316" r="2.8" fill="#1d1a3a"/>
+          <circle cx="124" cy="327" r="3.4" fill="#1d1a3a"/>
+          <!-- ball -->
+          <circle cx="190" cy="340" r="25" fill="#3fb6f0" stroke="#1d1a3a" stroke-width="2.5"/>
+          <path d="M166 336q24 12 48 0" stroke="#fff" stroke-width="6" fill="none"/>
+          <!-- star -->
+          <path d="M246 302l9 18 20 3-14 14 3 20-18-9-18 9 3-20-14-14 20-3z" fill="#ffd23f" stroke="#1d1a3a" stroke-width="2.5" stroke-linejoin="round"/>
+          <circle cx="240" cy="328" r="2.4" fill="#1d1a3a"/><circle cx="252" cy="328" r="2.4" fill="#1d1a3a"/>
+          <!-- bunny -->
+          <ellipse cx="294" cy="280" rx="7" ry="22" fill="#fff" stroke="#1d1a3a" stroke-width="2.5"/>
+          <ellipse cx="318" cy="280" rx="7" ry="22" fill="#fff" stroke="#1d1a3a" stroke-width="2.5"/>
+          <ellipse cx="294" cy="282" rx="3" ry="14" fill="#ff8fc2"/><ellipse cx="318" cy="282" rx="3" ry="14" fill="#ff8fc2"/>
+          <circle cx="306" cy="320" r="25" fill="#fff" stroke="#1d1a3a" stroke-width="2.5"/>
+          <circle cx="298" cy="316" r="2.6" fill="#1d1a3a"/><circle cx="314" cy="316" r="2.6" fill="#1d1a3a"/>
+          <circle cx="292" cy="326" r="4" fill="#ff8fc2" opacity=".7"/><circle cx="320" cy="326" r="4" fill="#ff8fc2" opacity=".7"/>
+          <!-- reflections -->
+          <path d="M84 124h40L84 210z" fill="#fff" opacity=".45"/>
+          <path d="M136 124h14L84 232v-22z" fill="#fff" opacity=".3"/>
+          <!-- rail + claw -->
+          <rect x="84" y="124" width="252" height="10" rx="5" fill="#8a8fa8" stroke="#1d1a3a" stroke-width="2"/>
+          <rect x="226" y="119" width="36" height="20" rx="6" fill="#5b6079" stroke="#1d1a3a" stroke-width="2"/>
+          <g id="claw">
+            <path d="M244 139v62" stroke="#1d1a3a" stroke-width="3"/>
+            <rect x="229" y="199" width="30" height="16" rx="6" fill="#c3c8db" stroke="#1d1a3a" stroke-width="2.5"/>
+            <path d="M236 215q-22 14-15 42q2 6 9 6M252 215q22 14 15 42q-2 6-9 6M244 215v46" stroke="#1d1a3a" stroke-width="8" fill="none" stroke-linecap="round"/>
+            <path d="M236 215q-22 14-15 42q2 6 9 6M252 215q22 14 15 42q-2 6-9 6M244 215v46" stroke="#c3c8db" stroke-width="4" fill="none" stroke-linecap="round"/>
+          </g>
+        </g>
+        <!-- control panel -->
+        <path d="M58 378h304l20 44H38z" fill="#ffd23f" stroke="#1d1a3a" stroke-width="4" stroke-linejoin="round"/>
+        <ellipse cx="128" cy="404" rx="20" ry="6" fill="#1d1a3a"/>
+        <path d="M128 402l-8-36" stroke="#1d1a3a" stroke-width="7" stroke-linecap="round"/>
+        <circle cx="119" cy="362" r="13" fill="#e8333c" stroke="#1d1a3a" stroke-width="3"/>
+        <circle cx="115" cy="358" r="4" fill="#fff" opacity=".6"/>
+        <ellipse cx="282" cy="402" rx="24" ry="9" fill="#1d1a3a"/>
+        <ellipse cx="282" cy="397" rx="22" ry="8" fill="#3fb6f0" stroke="#1d1a3a" stroke-width="2.5"/>
+        <ellipse cx="222" cy="402" rx="14" ry="6" fill="#1d1a3a"/>
+        <ellipse cx="222" cy="398" rx="13" ry="5" fill="#ff8fc2" stroke="#1d1a3a" stroke-width="2"/>
+        <!-- lower cabinet -->
+        <rect x="50" y="432" width="320" height="160" rx="16" fill="url(#cab)"/>
+        <g clip-path="url(#lc)"><rect x="306" y="432" width="64" height="160" fill="#1d1a3a" opacity=".15"/><rect x="60" y="442" width="8" height="140" rx="4" fill="#fff" opacity=".3"/></g>
+        <rect x="50" y="432" width="320" height="160" rx="16" fill="none" stroke="#1d1a3a" stroke-width="4"/>
+        <rect x="38" y="422" width="344" height="14" rx="5" fill="#e6b52a" stroke="#1d1a3a" stroke-width="3"/>
+        <rect x="94" y="460" width="76" height="96" rx="12" fill="#b8212a" stroke="#1d1a3a" stroke-width="3"/>
+        <rect x="99" y="472" width="66" height="30" rx="6" fill="#ffd23f" stroke="#1d1a3a" stroke-width="2.5"/>
+        <text x="132" y="493" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="12.5" fill="#1d1a3a">Free play</text>
+        <rect x="120" y="516" width="24" height="6" rx="3" fill="#1d1a3a"/>
+        <rect x="120" y="532" width="24" height="6" rx="3" fill="#1d1a3a"/>
+        <rect x="226" y="470" width="106" height="84" rx="14" fill="#1d1a3a"/>
+        <rect x="234" y="478" width="90" height="36" rx="9" fill="#3a3768"/>
+        <text x="279" y="502" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="600" font-size="15" fill="#ffd23f">Push</text>
+        <rect x="72" y="590" width="44" height="12" rx="4" fill="#1d1a3a"/>
+        <rect x="304" y="590" width="44" height="12" rx="4" fill="#1d1a3a"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="events">
+  <div class="wrap">
+    <div class="intro">
+      <h2>A claw machine fits every kind of party</h2>
+      <p>We match the machine, the prizes and the look to your event, from a backyard sixth birthday to a 200-guest reception.</p>
+    </div>
+    <div class="events">
+      <article class="ev"><svg aria-hidden="true"><use href="#i-balloon"/></svg><h3>Kids' birthdays</h3><p>The line-up machine. Plush pals, squishies and toys every kid wants to win.</p><ul><li>Kid-height controls</li><li>Guaranteed-win setting</li></ul></article>
+      <article class="ev"><svg aria-hidden="true"><use href="#i-rings"/></svg><h3>Weddings</h3><p>A favor station guests talk about. Fill it with mini bottles, candles or custom keepsakes.</p><ul><li>Custom marquee sign</li><li>Colours to match your palette</li></ul></article>
+      <article class="ev"><svg aria-hidden="true"><use href="#i-gift"/></svg><h3>Corporate events</h3><p>Branded swag that people actually line up for at trade shows, launches and holiday parties.</p><ul><li>Logo wrap available</li><li>Staffed by an attendant</li></ul></article>
+      <article class="ev"><svg aria-hidden="true"><use href="#i-flag"/></svg><h3>Schools and fairs</h3><p>A crowd-pleaser for carnivals, fundraisers and community days, indoors or under a tent.</p><ul><li>Coin or ticket mode</li><li>Fundraiser-friendly rates</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="band how" id="how">
+  <div class="wrap">
+    <div class="intro"><h2>Four easy steps to prize time</h2></div>
+    <ol class="steps">
+      <li><div class="ic"><svg aria-hidden="true"><use href="#i-cal"/></svg></div><h3>Pick your date</h3><p>Choose a package and tell us about your event.</p></li>
+      <li><div class="ic"><svg aria-hidden="true"><use href="#i-gift"/></svg></div><h3>Choose prizes</h3><p>Go with a themed mix or send us your own favors.</p></li>
+      <li><div class="ic"><svg aria-hidden="true"><use href="#i-truck"/></svg></div><h3>We set it up</h3><p>We arrive early, plug in and test every claw.</p></li>
+      <li><div class="ic"><svg aria-hidden="true"><use href="#i-joy"/></svg></div><h3>Guests play</h3><p>You enjoy the party. We pack up when it's over.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="packages">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Packages for parties big and small</h2>
+      <p>Every package includes delivery within our service area, setup, pickup and a stocked machine.</p>
+    </div>
+    <div class="pk">
+      <article class="card">
+        <h3>Party Pal</h3>
+        <div class="price">$295<small> / event</small></div>
+        <ul><li>1 classic claw machine</li><li>Up to 3 hours</li><li>75 plush prizes</li><li>Free-play mode</li></ul>
+        <a class="btn alt" href="#book">Choose Party Pal</a>
+      </article>
+      <article class="card hot">
+        <span class="tag">Most booked</span>
+        <h3>Main Event</h3>
+        <div class="price">$495<small> / event</small></div>
+        <ul><li>1 deluxe LED claw machine</li><li>Up to 5 hours</li><li>150 prizes, themed to your party</li><li>Custom marquee sign</li></ul>
+        <a class="btn" href="#book">Choose Main Event</a>
+      </article>
+      <article class="card">
+        <h3>Arcade Takeover</h3>
+        <div class="price">$895<small> / event</small></div>
+        <ul><li>2 claw machines</li><li>Up to 8 hours</li><li>300 prizes or your own favors</li><li>On-site attendant</li></ul>
+        <a class="btn alt" href="#book">Choose Takeover</a>
+      </article>
+    </div>
+    <p class="note">Sample packages, prices and copy for this design preview. Swap in your own.</p>
+  </div>
+</section>
+
+<section class="band faq" id="faq">
+  <div class="wrap">
+    <div><h2>Questions parents and planners ask</h2></div>
+    <div>
+      <details open><summary>How much space does a machine need?</summary><p>About a 3 × 3 ft footprint and roughly 6 ft of height, plus a standard wall outlet within 25 ft. We bring the extension cord.</p></details>
+      <details><summary>Can we choose the prizes?</summary><p>Yes. Pick from our themed mixes, or drop off your own favors and we'll load them before the event.</p></details>
+      <details><summary>Can the machine go outdoors?</summary><p>Under a tent or covered patio on level ground, yes. We'll ask about the spot when you book.</p></details>
+      <details><summary>Do guests need coins?</summary><p>No. Machines run in free-play mode by default. Coin or ticket mode is available for fundraisers.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band book" id="book">
+  <div class="wrap">
+    <div>
+      <h2>Let's get your date on the calendar</h2>
+      <p class="lead">Tell us when and where, and we'll reply with availability and a quote within one business day.</p>
+      <div class="contact"><span>(555) 555-0142</span><span>hello@clawpartyco.example</span></div>
+    </div>
+    <form id="f" novalidate>
+      <label>Your name<input id="f-name" name="name" autocomplete="name"></label>
+      <label>Email<input id="f-email" name="email" type="email" autocomplete="email"></label>
+      <label>Event date<input id="f-date" name="date" type="date"></label>
+      <label>Event type<select id="f-type" name="type"><option>Kids' birthday</option><option>Wedding</option><option>Corporate event</option><option>School or fair</option><option>Something else</option></select></label>
+      <label class="full">Anything we should know?<textarea id="f-notes" name="notes" placeholder="Guest count, venue, prize ideas…"></textarea></label>
+      <button class="btn" type="submit">Request a quote</button>
+      <p id="msg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <a class="logo" href="#top"><svg aria-hidden="true"><use href="#i-bear"/></svg>Claw Party Co.</a>
+    <ul><li><a href="#events">Events</a></li><li><a href="#packages">Packages</a></li><li><a href="#faq">FAQ</a></li><li><a href="#book">Book</a></li></ul>
+    <small>© 2026 Claw Party Co. Claw machine rentals for parties, weddings and events.</small>
+  </div>
+</footer>
+
+<script>
+{
+  document.getElementById('f').addEventListener('submit', e => {
+    e.preventDefault();
+    document.getElementById('msg').textContent = 'Design preview: the booking form gets connected in the next step.';
+  });
+}
+</script>
+</body>
+</html>

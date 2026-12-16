@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claw Party landing options</title>
+<meta name="claude:search" content="A chooser page comparing three landing page design directions for a claw machine rental business: a playful carnival style, an elegant champagne wedding style, and a bold arcade marquee style. Each option opens a full landing page preview.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Cormorant+Garamond:wght@600&family=Bungee&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f2ee,#16141a);--ink:light-dark(#1b1a1f,#f2f0ec);--card:light-dark(#fff,#211f26);--mute:light-dark(#5c5a63,#b5b2bb)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:0 auto;padding:clamp(32px,5vw,64px) max(5vw,16px)}
+h1{font-size:clamp(32px,4vw,46px);line-height:1.05;margin:0 0 10px;font-weight:600}
+main>p{color:var(--mute);max-width:40em;margin:0 0 36px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+a.opt{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:var(--card);border-radius:18px;overflow:hidden;box-shadow:0 1px 3px #0002;transition:transform .15s}
+a.opt:hover{transform:translateY(-3px)}
+a.opt:focus-visible{outline:3px solid #2340ff;outline-offset:3px}
+.sw{height:200px;display:grid;place-items:center;padding:20px;text-align:center}
+.sw span{font-size:34px;line-height:1.05}
+.body{padding:20px 22px 24px;display:grid;gap:8px}
+.body h2{margin:0;font-size:20px}
+.body p{margin:0;color:var(--mute)}
+.chips{display:flex;gap:6px;margin-top:6px}
+.chips i{width:26px;height:26px;border-radius:50%;border:2px solid #0002}
+.a .sw{background:#ffd23f;color:#e8333c;font-family:Fredoka,sans-serif}
+.b .sw{background:#f5ddd7;color:#5b1a2e;font-family:"Cormorant Garamond",serif}
+.c .sw{background:#2340ff;color:#fff;font-family:Bungee,sans-serif}
+.c .sw span{text-shadow:3px 3px 0 #ff4fa3}
+@media(max-width:860px){.grid{grid-template-columns:1fr;max-width:520px}}
+@media(prefers-reduced-motion:reduce){a.opt{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Three landing page directions</h1>
+  <p>Same content, three different looks. Open each one to see the full page, then pick a favourite (or mix parts you like).</p>
+  <div class="grid">
+    <a class="opt a" href="options/carnival.html">
+      <div class="sw"><span>Bring the arcade to your party</span></div>
+      <div class="body"><h2>A · Carnival</h2><p>Bright, chunky and playful. Leans into kids' birthdays and family events.</p><div class="chips"><i style="background:#ffd23f"></i><i style="background:#e8333c"></i><i style="background:#3fb6f0"></i><i style="background:#ff8fc2"></i></div></div>
+    </a>
+    <a class="opt b" href="options/champagne.html">
+      <div class="sw"><span>The favor station your guests will remember</span></div>
+      <div class="body"><h2>B · Champagne</h2><p>Elegant blush, burgundy and gold. Leans into weddings and upscale events.</p><div class="chips"><i style="background:#f5ddd7"></i><i style="background:#5b1a2e"></i><i style="background:#c79a4b"></i><i style="background:#8ea58c"></i></div></div>
+    </a>
+    <a class="opt c" href="options/marquee.html">
+      <div class="sw"><span>The claw machine is coming</span></div>
+      <div class="body"><h2>C · Marquee</h2><p>Bold arcade pop with blinking lights. Works across every kind of event.</p><div class="chips"><i style="background:#2340ff"></i><i style="background:#ff4fa3"></i><i style="background:#ffe14d"></i><i style="background:#0d0a2e"></i></div></div>
+    </a>
+  </div>
+</main>
+</body>
+</html>

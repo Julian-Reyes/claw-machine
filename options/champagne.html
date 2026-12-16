@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claw Party champagne</title>
+<meta name="claude:search" content="Landing page design for a claw machine rental business serving weddings, kids' parties and corporate events. Elegant blush and burgundy style with gold accents, a serif headline and an illustrated claw machine filled with gift-box favors under an arch, plus events, steps, sample packages, FAQ and an inquiry form.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--blush:#f5ddd7;--blush-d:#e9bfb5;--wine:#5b1a2e;--wine-d:#3a0f1d;--gold:#c79a4b;--gold-l:#e6c98e;--sage:#8ea58c;--ink:#2b1a20;--white:#fffdfb}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--white);color:var(--ink);font:17px/1.65 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0;color:var(--wine)}
+h1{font-size:clamp(46px,6.4vw,80px);font-weight:500}
+h2{font-size:clamp(36px,4.4vw,54px);font-weight:500}
+h3{font-size:28px}
+p{margin:0}
+a{color:inherit}
+svg{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(56px,8vw,120px);padding-inline:max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 30px;border-radius:999px;font:500 16px Jost,sans-serif;letter-spacing:.02em;text-decoration:none;background:var(--wine);color:var(--white);border:1px solid var(--wine);transition:background .2s,color .2s;cursor:pointer}
+.btn:hover{background:var(--wine-d)}
+.btn.ghost{background:transparent;color:var(--wine)}
+.btn.ghost:hover{background:var(--wine);color:var(--white)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+em{font-style:italic}
+
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--blush) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--blush-d)}
+nav .wrap{display:flex;align-items:center;gap:28px;padding:14px max(5vw,16px)}
+.logo{font:600 26px "Cormorant Garamond",serif;color:var(--wine);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:10px}
+.logo svg{width:30px;height:30px}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:16px}
+nav ul a{text-decoration:none}
+nav ul a:hover{color:var(--gold)}
+nav .btn{min-height:44px;padding:0 22px;font-size:15px}
+@media(max-width:860px){nav ul{display:none}}
+
+.hero{background:var(--blush)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.hero h1 em{font-weight:500}
+.hero p.lead{font-size:clamp(18px,1.6vw,20px);margin:26px 0 36px;max-width:32em}
+.ctas{display:flex;flex-wrap:wrap;gap:14px}
+.facts{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:44px;padding-top:24px;border-top:1px solid var(--blush-d);list-style:none;padding-left:0;font-size:15px}
+.facts li{display:flex;align-items:center;gap:10px}
+.facts li::before{content:"";width:8px;height:8px;background:var(--gold);transform:rotate(45deg)}
+.arch{position:relative;background:var(--white);border:1px solid var(--gold);border-radius:999px 999px 18px 18px;padding:clamp(28px,4vw,56px) clamp(20px,4vw,48px) 0;outline:1px solid var(--gold);outline-offset:-12px;display:grid;place-items:end center;aspect-ratio:4/5;max-height:680px;margin-inline:auto;width:min(100%,500px)}
+.arch .machine{width:86%;display:block}
+.arch .sprig{position:absolute;width:30%;bottom:-6px}
+.arch .sprig.l{left:-8%}
+.arch .sprig.r{right:-8%;transform:scaleX(-1)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.arch{width:min(86%,420px)}}
+#claw{transform-origin:187px 178px;animation:sway 4s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@media(prefers-reduced-motion:reduce){#claw{animation:none}html{scroll-behavior:auto}}
+
+.intro{text-align:center;max-width:680px;margin:0 auto 56px}
+.intro p{margin-top:16px;font-size:18px}
+.orn{display:block;width:120px;margin:0 auto 18px}
+.events{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--gold)}
+.ev{padding:36px 28px 8px;border-right:1px solid var(--blush-d)}
+.ev:last-child{border-right:0}
+.ev svg{width:52px;height:52px;margin-bottom:18px}
+.ev p{margin-top:12px}
+.ev .k{display:block;margin-top:16px;font:italic 500 19px "Cormorant Garamond",serif;color:var(--gold)}
+@media(max-width:1000px){.events{grid-template-columns:repeat(2,minmax(0,1fr))}.ev:nth-child(2){border-right:0}.ev{border-bottom:1px solid var(--blush-d);padding-bottom:32px}}
+@media(max-width:560px){.events{grid-template-columns:1fr}.ev{border-right:0}}
+
+.feature{background:var(--wine);color:var(--blush)}
+.feature .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.feature h2{color:var(--white)}
+.feature p{margin-top:18px;font-size:18px;max-width:34em}
+.feature ul{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px}
+.feature li{display:flex;gap:14px;align-items:baseline}
+.feature li::before{content:"";flex:none;width:8px;height:8px;background:var(--gold);transform:rotate(45deg) translateY(-2px)}
+.swatches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.sw{border-radius:999px 999px 12px 12px;aspect-ratio:3/5;display:flex;align-items:flex-end;justify-content:center;padding:18px 8px;font:italic 500 20px "Cormorant Garamond",serif;border:1px solid var(--gold)}
+.sw:nth-child(1){background:var(--blush);color:var(--wine)}
+.sw:nth-child(2){background:var(--gold-l);color:var(--wine-d);transform:translateY(-28px)}
+.sw:nth-child(3){background:var(--white);color:var(--wine)}
+@media(max-width:820px){.feature .wrap{grid-template-columns:1fr}.swatches{max-width:420px}}
+
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;list-style:none;padding:0;margin:0;position:relative;text-align:center}
+.steps::before{content:"";position:absolute;top:40px;left:12%;right:12%;border-top:1px solid var(--gold)}
+.steps li{position:relative}
+.steps .ic{width:80px;height:80px;margin:0 auto 22px;border-radius:50%;background:var(--white);border:1px solid var(--gold);display:grid;place-items:center}
+.steps .ic svg{width:40px;height:40px}
+.steps h3{font-size:26px}
+.steps p{margin-top:8px;max-width:20em;margin-inline:auto}
+@media(max-width:820px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:44px}.steps::before{display:none}}
+@media(max-width:480px){.steps{grid-template-columns:1fr}}
+
+.pkgs{background:var(--blush)}
+.pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--white);border:1px solid var(--gold);border-radius:18px;overflow:hidden}
+.card{padding:44px 36px;display:flex;flex-direction:column;gap:14px;border-right:1px solid var(--blush-d)}
+.card:last-child{border-right:0}
+.card.hot{background:var(--wine);color:var(--blush)}
+.card.hot h3{color:var(--white)}
+.card .lbl{font:italic 500 19px "Cormorant Garamond",serif;color:var(--gold)}
+.card .price{font:500 60px/1 "Cormorant Garamond",serif;color:var(--wine)}
+.card.hot .price{color:var(--gold-l)}
+.card .price small{font:400 16px Jost,sans-serif;color:var(--ink)}
+.card.hot .price small{color:var(--blush)}
+.card ul{list-style:none;padding:0;margin:8px 0 18px;display:grid;gap:10px}
+.card li{padding-bottom:10px;border-bottom:1px solid var(--blush-d)}
+.card.hot li{border-color:#7d3549}
+.card .btn{margin-top:auto}
+.card.hot .btn{background:var(--gold-l);color:var(--wine-d);border-color:var(--gold-l)}
+.note{margin-top:24px;font-size:14px;text-align:center;opacity:.75}
+@media(max-width:900px){.pk{grid-template-columns:1fr}.card{border-right:0;border-bottom:1px solid var(--blush-d)}}
+
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px}
+.faq .side p{margin-top:16px}
+details{border-bottom:1px solid var(--blush-d)}
+details:first-child{border-top:1px solid var(--blush-d)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:22px 0;font:600 24px "Cormorant Garamond",serif;color:var(--wine)}
+summary::after{content:"+";font:300 28px Jost,sans-serif;color:var(--gold);line-height:1}
+details[open] summary::after{content:"–"}
+details p{padding-bottom:22px;max-width:40em}
+@media(max-width:820px){.faq .wrap{grid-template-columns:1fr;gap:28px}}
+
+.book{background:var(--wine);color:var(--blush)}
+.book .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:56px;align-items:center}
+.book h2{color:var(--white)}
+.book p.lead{font-size:19px;margin-top:18px}
+.contact{margin-top:32px;display:grid;gap:4px;font-size:18px;color:var(--gold-l)}
+form{background:var(--white);color:var(--ink);border-radius:18px;padding:36px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;outline:1px solid var(--gold);outline-offset:-10px}
+label{display:grid;gap:6px;font-size:14px;font-weight:500;color:var(--wine)}
+label.full{grid-column:1/-1}
+input,select,textarea{font:16px Jost,sans-serif;padding:12px 2px;border:0;border-bottom:1px solid var(--gold);background:transparent;color:var(--ink);min-height:46px;width:100%;border-radius:0}
+input:focus,select:focus,textarea:focus{outline:none;border-bottom:2px solid var(--wine)}
+textarea{min-height:90px;resize:vertical}
+form .btn{grid-column:1/-1;margin-top:6px}
+#msg{grid-column:1/-1;color:var(--wine);min-height:1.5em;font-style:italic}
+@media(max-width:820px){.book .wrap{grid-template-columns:1fr}}
+@media(max-width:480px){form{grid-template-columns:1fr;padding:26px}}
+
+footer{background:var(--wine-d);color:var(--blush)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px 48px;justify-content:space-between;align-items:center}
+footer .logo{margin:0;color:var(--white)}
+footer ul{display:flex;flex-wrap:wrap;gap:24px;list-style:none;padding:0;margin:0}
+footer a{text-decoration:none}
+footer small{flex-basis:100%;opacity:.65}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-balloon" viewBox="0 0 48 48"><g fill="none" stroke="#5b1a2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 4c8 0 13 6 13 14 0 8-7 15-13 15s-13-7-13-15C11 10 16 4 24 4z"/><path d="M22 33h4l-2 3zM24 36c-3 3 3 5 0 9"/></g><path d="M18 11c-2 2-3 5-2 8" stroke="#c79a4b" stroke-width="2" fill="none" stroke-linecap="round"/></symbol>
+  <symbol id="i-rings" viewBox="0 0 48 48"><g fill="none" stroke-width="2"><circle cx="18" cy="29" r="11" stroke="#5b1a2e"/><circle cx="30" cy="29" r="11" stroke="#5b1a2e"/><path d="M30 6l5 5-5 6-5-6z" stroke="#c79a4b" stroke-linejoin="round"/></g></symbol>
+  <symbol id="i-gift" viewBox="0 0 48 48"><g fill="none" stroke="#5b1a2e" stroke-width="2" stroke-linejoin="round"><rect x="8" y="20" width="32" height="22" rx="2"/><rect x="5" y="14" width="38" height="7" rx="2"/><path d="M24 14v28"/></g><path d="M24 14c-4-8-12-6-10-2 1 2 6 2 10 2zM24 14c4-8 12-6 10-2-1 2-6 2-10 2z" fill="none" stroke="#c79a4b" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 48 48"><g fill="none" stroke="#5b1a2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6v38M5 44h12"/><path d="M12 8h26l-6 8 6 8H12z"/></g><circle cx="22" cy="16" r="3" fill="#c79a4b"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 48 48"><g fill="none" stroke="#5b1a2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="10" width="36" height="32" rx="4"/><path d="M6 19h36M15 5v9M33 5v9"/></g><path d="M17 31l5 4 9-10" fill="none" stroke="#c79a4b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 48 48"><g fill="none" stroke="#5b1a2e" stroke-width="2" stroke-linejoin="round"><rect x="3" y="12" width="26" height="21" rx="2"/><path d="M29 18h8l7 8v7H29z"/><circle cx="12" cy="36" r="4"/><circle cx="36" cy="36" r="4"/></g><path d="M32 21h4l4 5h-8z" fill="#c79a4b"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 48 48"><path d="M24 4l4 14 14 6-14 6-4 14-4-14-14-6 14-6z" fill="none" stroke="#5b1a2e" stroke-width="2" stroke-linejoin="round"/><path d="M38 6l1.5 4 4 1.5-4 1.5-1.5 4-1.5-4-4-1.5 4-1.5z" fill="#c79a4b"/></symbol>
+  <symbol id="i-logo" viewBox="0 0 48 48"><g fill="none" stroke="#c79a4b" stroke-width="2.4" stroke-linecap="round"><path d="M10 6h28M24 6v14"/><path d="M24 22c-8 4-10 10-6 18M24 22c8 4 10 10 6 18M24 22v16"/></g><circle cx="24" cy="21" r="3" fill="#5b1a2e"/></symbol>
+  <symbol id="sprig" viewBox="0 0 120 120"><path d="M110 118C80 96 50 70 20 20" stroke="#6f8a6d" stroke-width="2.5" fill="none" stroke-linecap="round"/><g fill="#8ea58c"><ellipse cx="34" cy="40" rx="11" ry="6" transform="rotate(-30 34 40)"/><ellipse cx="28" cy="58" rx="12" ry="6.5" transform="rotate(40 28 58)"/><ellipse cx="54" cy="62" rx="12" ry="6.5" transform="rotate(-35 54 62)"/><ellipse cx="50" cy="82" rx="13" ry="7" transform="rotate(35 50 82)"/><ellipse cx="78" cy="86" rx="13" ry="7" transform="rotate(-35 78 86)"/><ellipse cx="76" cy="104" rx="12" ry="6.5" transform="rotate(30 76 104)"/></g><circle cx="20" cy="20" r="5" fill="#e9bfb5"/></symbol>
+</svg>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top"><svg aria-hidden="true"><use href="#i-logo"/></svg>Claw Party Co.</a>
+    <ul>
+      <li><a href="#events">Occasions</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#packages">Packages</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a class="btn" href="#book">Check availability</a>
+  </div>
+</nav>
+
+<header class="hero band" id="top">
+  <div class="wrap">
+    <div>
+      <h1>The favor station your guests will <em>remember</em></h1>
+      <p class="lead">Beautifully styled claw machines for weddings, birthdays and celebrations of every size. Filled with favors you choose, delivered and set up by our team.</p>
+      <div class="ctas">
+        <a class="btn" href="#book">Check your date</a>
+        <a class="btn ghost" href="#packages">View packages</a>
+      </div>
+      <ul class="facts">
+        <li>White-glove setup</li>
+        <li>Styled to your palette</li>
+        <li>Your favors, or ours</li>
+      </ul>
+    </div>
+    <div class="arch">
+      <svg class="sprig l" aria-hidden="true" viewBox="0 0 120 120"><use href="#sprig"/></svg>
+      <svg class="sprig r" aria-hidden="true" viewBox="0 0 120 120"><use href="#sprig"/></svg>
+      <svg class="machine" viewBox="0 0 420 640" role="img" aria-label="Illustration of a burgundy and gold claw machine filled with wrapped gift favors">
+        <defs>
+          <linearGradient id="wine" x1="0" x2="1"><stop offset="0" stop-color="#7a2840"/><stop offset="1" stop-color="#4a1424"/></linearGradient>
+          <linearGradient id="gls" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf7"/><stop offset="1" stop-color="#f1d3cb"/></linearGradient>
+          <linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#e6c98e"/><stop offset="1" stop-color="#b58838"/></linearGradient>
+          <clipPath id="gc"><rect x="74" y="154" width="272" height="232" rx="4"/></clipPath>
+        </defs>
+        <ellipse cx="210" cy="626" rx="170" ry="10" fill="#5b1a2e" opacity=".14"/>
+        <!-- crown -->
+        <path d="M56 140V112Q56 28 210 28Q364 28 364 112V140Z" fill="url(#wine)" stroke="#c79a4b" stroke-width="3"/>
+        <rect x="110" y="72" width="200" height="50" rx="25" fill="#f5ddd7" stroke="#c79a4b" stroke-width="2"/>
+        <text x="210" y="106" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-weight="600" font-size="30" fill="#5b1a2e">Take a favor</text>
+        <g fill="#e6c98e">
+          <circle cx="74" cy="86" r="4"/><circle cx="91" cy="66" r="4"/><circle cx="119" cy="52" r="4"/><circle cx="159" cy="43" r="4"/><circle cx="210" cy="40" r="4"/><circle cx="261" cy="43" r="4"/><circle cx="301" cy="52" r="4"/><circle cx="329" cy="66" r="4"/><circle cx="346" cy="86" r="4"/>
+        </g>
+        <!-- glass box -->
+        <rect x="56" y="140" width="308" height="260" fill="url(#wine)" stroke="#c79a4b" stroke-width="3"/>
+        <rect x="74" y="154" width="272" height="232" rx="4" fill="url(#gls)" stroke="#c79a4b" stroke-width="2"/>
+        <g clip-path="url(#gc)">
+          <!-- back row -->
+          <rect x="78" y="356" width="70" height="40" rx="3" fill="#e9bfb5"/>
+          <rect x="268" y="352" width="76" height="40" rx="3" fill="#fff" stroke="#e9bfb5" stroke-width="2"/>
+          <!-- gift 1 -->
+          <rect x="86" y="322" width="62" height="64" rx="3" fill="#fff" stroke="#5b1a2e" stroke-width="2"/>
+          <rect x="113" y="322" width="8" height="64" fill="url(#gold)"/>
+          <rect x="86" y="346" width="62" height="8" fill="url(#gold)"/>
+          <path d="M117 322c-6-14-22-12-18-4 2 4 10 4 18 4zM117 322c6-14 22-12 18-4-2 4-10 4-18 4z" fill="#e6c98e" stroke="#b58838" stroke-width="1.5"/>
+          <!-- gift 2 -->
+          <rect x="154" y="342" width="52" height="44" rx="3" fill="#e9a9a0" stroke="#5b1a2e" stroke-width="2"/>
+          <rect x="176" y="342" width="7" height="44" fill="#fffaf7"/>
+          <path d="M179 342c-4-10-15-9-12-3 1 3 7 3 12 3zM179 342c4-10 15-9 12-3-1 3-7 3-12 3z" fill="#fffaf7" stroke="#5b1a2e" stroke-width="1.5"/>
+          <!-- bottle -->
+          <rect x="212" y="318" width="24" height="68" rx="9" fill="#3a0f1d"/>
+          <rect x="218" y="296" width="12" height="28" rx="3" fill="url(#gold)"/>
+          <rect x="214" y="342" width="20" height="22" rx="2" fill="#f5ddd7"/>
+          <rect x="216" y="324" width="4" height="54" rx="2" fill="#fff" opacity=".25"/>
+          <!-- gift 3 -->
+          <rect x="242" y="330" width="60" height="56" rx="3" fill="url(#gold)" stroke="#5b1a2e" stroke-width="2"/>
+          <rect x="268" y="330" width="8" height="56" fill="#5b1a2e"/>
+          <path d="M272 330c-5-12-19-10-15-3 2 3 8 3 15 3zM272 330c5-12 19-10 15-3-2 3-8 3-15 3z" fill="#7a2840"/>
+          <!-- hat box -->
+          <path d="M306 350h36v36h-36z" fill="#fffaf7" stroke="#5b1a2e" stroke-width="2"/>
+          <rect x="302" y="344" width="44" height="10" rx="3" fill="#e9bfb5" stroke="#5b1a2e" stroke-width="2"/>
+          <!-- reflections -->
+          <path d="M84 164h38L84 240z" fill="#fff" opacity=".7"/>
+          <path d="M134 164h12L84 264v-18z" fill="#fff" opacity=".5"/>
+          <!-- rail + claw -->
+          <rect x="84" y="164" width="252" height="8" rx="4" fill="url(#gold)"/>
+          <rect x="170" y="160" width="34" height="18" rx="5" fill="#b58838"/>
+          <g id="claw">
+            <path d="M187 178v58" stroke="#5b1a2e" stroke-width="2.5"/>
+            <rect x="173" y="234" width="28" height="15" rx="6" fill="url(#gold)" stroke="#8a6526" stroke-width="1.5"/>
+            <path d="M180 249q-22 14-15 42q2 6 9 6M194 249q22 14 15 42q-2 6-9 6M187 249v46" stroke="#8a6526" stroke-width="7" fill="none" stroke-linecap="round"/>
+            <path d="M180 249q-22 14-15 42q2 6 9 6M194 249q22 14 15 42q-2 6-9 6M187 249v46" stroke="#e6c98e" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+          </g>
+        </g>
+        <!-- control panel -->
+        <path d="M56 400h308l18 42H38z" fill="#f5ddd7" stroke="#c79a4b" stroke-width="3" stroke-linejoin="round"/>
+        <ellipse cx="128" cy="426" rx="18" ry="5" fill="#5b1a2e"/>
+        <path d="M128 424l-7-30" stroke="#5b1a2e" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="120" cy="390" r="11" fill="url(#gold)" stroke="#8a6526" stroke-width="1.5"/>
+        <ellipse cx="282" cy="424" rx="22" ry="8" fill="#3a0f1d"/>
+        <ellipse cx="282" cy="420" rx="20" ry="7" fill="url(#gold)"/>
+        <!-- lower cabinet -->
+        <rect x="38" y="442" width="344" height="10" fill="url(#gold)"/>
+        <rect x="48" y="452" width="324" height="160" rx="8" fill="url(#wine)"/>
+        <rect x="62" y="466" width="296" height="132" rx="6" fill="none" stroke="#c79a4b" stroke-width="1.5"/>
+        <rect x="110" y="486" width="200" height="42" rx="21" fill="#f5ddd7" stroke="#c79a4b" stroke-width="2"/>
+        <text x="210" y="514" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-weight="600" font-size="22" fill="#5b1a2e">With love</text>
+        <rect x="160" y="544" width="100" height="40" rx="8" fill="#3a0f1d" stroke="#c79a4b" stroke-width="1.5"/>
+        <text x="210" y="570" text-anchor="middle" font-family="Jost, sans-serif" font-size="14" fill="#e6c98e">Push</text>
+        <rect x="64" y="612" width="40" height="10" rx="3" fill="url(#gold)"/>
+        <rect x="316" y="612" width="40" height="10" rx="3" fill="url(#gold)"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="events">
+  <div class="wrap">
+    <div class="intro">
+      <svg class="orn" viewBox="0 0 120 12" aria-hidden="true"><path d="M0 6h50M70 6h50" stroke="#c79a4b"/><path d="M60 1l5 5-5 5-5-5z" fill="#c79a4b"/></svg>
+      <h2>For every occasion worth celebrating</h2>
+      <p>One machine, styled four ways. We tailor the prizes, signage and finish to the room it stands in.</p>
+    </div>
+    <div class="events">
+      <article class="ev"><svg aria-hidden="true"><use href="#i-rings"/></svg><h3>Weddings</h3><p>A favor station and an icebreaker in one. Filled with mini bottles, candles or monogrammed keepsakes.</p><span class="k">Custom marquee names</span></article>
+      <article class="ev"><svg aria-hidden="true"><use href="#i-balloon"/></svg><h3>Birthdays</h3><p>From first birthdays to milestone fortieths, stocked with plush, sweets or grown-up treats.</p><span class="k">Kid-friendly win settings</span></article>
+      <article class="ev"><svg aria-hidden="true"><use href="#i-gift"/></svg><h3>Corporate</h3><p>Holiday parties, product launches and trade-show booths with your branded swag inside.</p><span class="k">Logo wraps available</span></article>
+      <article class="ev"><svg aria-hidden="true"><use href="#i-flag"/></svg><h3>Community</h3><p>Galas, school fairs and fundraisers. Coin or ticket mode lets every play raise money.</p><span class="k">Nonprofit rates</span></article>
+    </div>
+  </div>
+</section>
+
+<section class="band feature">
+  <div class="wrap">
+    <div>
+      <h2>Styled to match your day</h2>
+      <p>Send us your colour palette and we'll dress the machine to suit: marquee lettering, wrapped favors and finishing touches that sit naturally beside your florals and table settings.</p>
+      <ul>
+        <li>Personalised marquee with your names or event title</li>
+        <li>Favors wrapped in your wedding colours</li>
+        <li>An attendant in event attire, on request</li>
+      </ul>
+    </div>
+    <div class="swatches" aria-hidden="true">
+      <div class="sw">Blush</div>
+      <div class="sw">Champagne</div>
+      <div class="sw">Ivory</div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="wrap">
+    <div class="intro"><h2>Simple from first inquiry to last guest</h2></div>
+    <ol class="steps">
+      <li><div class="ic"><svg aria-hidden="true"><use href="#i-cal"/></svg></div><h3>Reserve</h3><p>Check your date and choose the package that suits your guest count.</p></li>
+      <li><div class="ic"><svg aria-hidden="true"><use href="#i-gift"/></svg></div><h3>Curate</h3><p>Pick a favor collection or send yours. We'll wrap and load them.</p></li>
+      <li><div class="ic"><svg aria-hidden="true"><use href="#i-truck"/></svg></div><h3>Deliver</h3><p>We arrive before your guests, set up, style and test.</p></li>
+      <li><div class="ic"><svg aria-hidden="true"><use href="#i-spark"/></svg></div><h3>Celebrate</h3><p>Guests play all evening. We collect everything after.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band pkgs" id="packages">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Packages</h2>
+      <p>Delivery, setup and collection are included in every package.</p>
+    </div>
+    <div class="pk">
+      <article class="card">
+        <span class="lbl">For intimate gatherings</span>
+        <h3>The Petite</h3>
+        <div class="price">$345 <small>per event</small></div>
+        <ul><li>One classic machine</li><li>Three hours of play</li><li>75 favors from our collection</li><li>Free-play mode</li></ul>
+        <a class="btn ghost" href="#book">Inquire</a>
+      </article>
+      <article class="card hot">
+        <span class="lbl">Most requested</span>
+        <h3>The Signature</h3>
+        <div class="price">$595 <small>per event</small></div>
+        <ul><li>One styled machine in your colours</li><li>Five hours of play</li><li>150 wrapped favors</li><li>Personalised marquee</li></ul>
+        <a class="btn" href="#book">Inquire</a>
+      </article>
+      <article class="card">
+        <span class="lbl">For grand celebrations</span>
+        <h3>The Grand</h3>
+        <div class="price">$995 <small>per event</small></div>
+        <ul><li>Two styled machines</li><li>Up to eight hours</li><li>300 favors, or load your own</li><li>Dedicated attendant</li></ul>
+        <a class="btn ghost" href="#book">Inquire</a>
+      </article>
+    </div>
+    <p class="note">Sample packages, prices and copy for this design preview.</p>
+  </div>
+</section>
+
+<section class="band faq" id="faq">
+  <div class="wrap">
+    <div class="side"><h2>Good to know</h2><p>Anything else, just ask. We're happy to talk through your venue and plans.</p></div>
+    <div>
+      <details open><summary>How much space does the machine need?</summary><p>About three by three feet of floor and six feet of height, near a standard outlet. We bring a discreet cord cover for walkways.</p></details>
+      <details><summary>Can we provide our own favors?</summary><p>Of course. Drop them off a week ahead and we'll wrap and load them, or we can source favors to match your theme.</p></details>
+      <details><summary>Will it work at an outdoor venue?</summary><p>Yes, under a tent or covered area on level ground, with power nearby. We'll confirm details with your venue coordinator.</p></details>
+      <details><summary>How far ahead should we book?</summary><p>Weekend dates in peak wedding season fill early, so we suggest reaching out two to three months ahead.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band book" id="book">
+  <div class="wrap">
+    <div>
+      <h2>Let's plan something delightful</h2>
+      <p class="lead">Share a few details and we'll reply with availability and a tailored quote within one business day.</p>
+      <div class="contact"><span>(555) 555-0142</span><span>hello@clawpartyco.example</span></div>
+    </div>
+    <form id="f" novalidate>
+      <label>Your name<input id="f-name" name="name" autocomplete="name"></label>
+      <label>Email<input id="f-email" name="email" type="email" autocomplete="email"></label>
+      <label>Event date<input id="f-date" name="date" type="date"></label>
+      <label>Occasion<select id="f-type" name="type"><option>Wedding</option><option>Birthday</option><option>Corporate event</option><option>Community event</option><option>Something else</option></select></label>
+      <label class="full">Tell us about your celebration<textarea id="f-notes" name="notes" placeholder="Venue, guest count, colours, favor ideas…"></textarea></label>
+      <button class="btn" type="submit">Send inquiry</button>
+      <p id="msg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <a class="logo" href="#top"><svg aria-hidden="true"><use href="#i-logo"/></svg>Claw Party Co.</a>
+    <ul><li><a href="#events">Occasions</a></li><li><a href="#packages">Packages</a></li><li><a href="#faq">FAQ</a></li><li><a href="#book">Inquire</a></li></ul>
+    <small>© 2026 Claw Party Co. Claw machine rentals for weddings, parties and events.</small>
+  </div>
+</footer>
+
+<script>
+{
+  document.getElementById('f').addEventListener('submit', e => {
+    e.preventDefault();
+    document.getElementById('msg').textContent = 'Design preview: the inquiry form gets connected in the next step.';
+  });
+}
+</script>
+</body>
+</html>
