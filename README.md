@@ -1,10 +1,10 @@
-# Claw Party Co. website
+# Claw Party Co. — site
 
-Landing page design options for a claw machine rental business (kids' parties, weddings and events).
+Opções de design da página inicial para uma empresa de aluguel de máquinas de pelúcia (festas infantis, casamentos e eventos).
 
-- `index.html` — compare the three directions
-- `options/carnival.html` — A: bright and playful
-- `options/champagne.html` — B: elegant, wedding-focused
-- `options/marquee.html` — C: bold arcade pop
+- `index.html` — compare as três opções
+- `options/carnival.html` — A · Carnaval: colorida e divertida
+- `options/champagne.html` — B · Champanhe: elegante, para casamentos
+- `options/marquee.html` — C · Letreiro: estilo fliperama ousado
 
-Business name, prices and copy are placeholders.
+O nome da empresa, os preços e os textos são exemplos.
