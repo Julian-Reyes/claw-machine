@@ -1,0 +1,84 @@
+/*
+ * Shared components (menu, WhatsApp button, calendar, form extras).
+ * Each page sets these variables in its own <style> to match its look:
+ * --ui-accent --ui-on-accent --ui-ink --ui-surface --ui-line --ui-radius
+ * --ui-shadow --ui-nav-bg --ui-nav-border --ui-err --ui-display
+ * --ui-free --ui-booked
+ */
+
+/* ---------- mobile menu ---------- */
+.menu-btn{display:none;width:44px;height:44px;padding:0;border:0;border-radius:10px;background:transparent;color:inherit;cursor:pointer;flex:none}
+.menu-btn span{display:block;width:24px;height:2.5px;margin:0 auto;background:currentColor;border-radius:2px;transition:transform .2s,opacity .2s}
+.menu-btn span+span{margin-top:5px}
+.menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+nav .m-only{display:none}
+@media(max-width:860px){
+  .menu-btn{display:block}
+  nav ul.open{display:flex;flex-direction:column;gap:0;position:absolute;top:100%;left:0;right:0;background:var(--ui-nav-bg);padding:4px max(5vw,16px) 14px;border-bottom:var(--ui-nav-border,0)}
+  nav ul.open a{display:block;padding:12px 0;font-size:18px}
+  nav ul.open .m-only{display:block}
+}
+@media(max-width:520px){nav .wrap>.btn{display:none}}
+
+/* ---------- floating WhatsApp button ---------- */
+.wa-float{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:max(18px,env(safe-area-inset-bottom,0px));z-index:30;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.28);transition:transform .15s}
+.wa-float:hover{transform:scale(1.07)}
+.wa-float:focus-visible{outline:3px solid var(--ui-accent);outline-offset:3px}
+.wa-float svg{width:32px;height:32px}
+
+/* ---------- calendar ---------- */
+.cal{margin-top:28px;max-width:380px;background:var(--ui-surface);color:var(--ui-ink);border:2px solid var(--ui-line);border-radius:var(--ui-radius);box-shadow:var(--ui-shadow,none);padding:16px 16px 14px}
+.cal-label{margin:0 0 6px;font-weight:700;font-size:15px}
+.cal-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.cal-title{font-family:var(--ui-display);font-weight:inherit;font-size:19px;text-align:center}
+.cal-nav{width:44px;height:44px;flex:none;border-radius:50%;border:2px solid var(--ui-line);background:transparent;color:inherit;font:22px/1 system-ui,sans-serif;cursor:pointer}
+.cal-nav:disabled{opacity:.25;cursor:default}
+.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}
+.cal-w{font-size:13px;font-weight:700;opacity:.6;padding:2px 0}
+.cal-d{aspect-ratio:1;min-height:36px;padding:0;border:0;border-radius:10px;background:var(--ui-free);color:inherit;font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.cal-d:hover:not(:disabled){outline:2px solid var(--ui-accent);outline-offset:-2px}
+.cal-d:focus-visible{outline:3px solid var(--ui-accent);outline-offset:1px}
+.cal-d.booked{background:var(--ui-booked);text-decoration:line-through;opacity:.75;cursor:not-allowed}
+.cal-d.past{background:transparent;opacity:.3;cursor:default}
+.cal-d.sel{background:var(--ui-accent);color:var(--ui-on-accent,#fff)}
+.cal-key{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:12px 0 0;font-size:13px}
+.cal-key .k{width:14px;height:14px;border-radius:4px}
+.cal-key .k-free{background:var(--ui-free)}
+.cal-key .k-booked{background:var(--ui-booked);margin-left:12px}
+.cal-note{margin:8px 0 0;font-size:13px;color:var(--ui-err)}
+
+/* ---------- form extras ---------- */
+form .opt{font-weight:400;opacity:.7}
+form .err{display:block;color:var(--ui-err);font-size:14px;font-weight:600;line-height:1.35}
+form [aria-invalid="true"]{border-color:var(--ui-err) !important}
+.hp{position:absolute !important;left:-9999px;width:1px;height:1px;opacity:0}
+fieldset.extras{grid-column:1/-1;border:0;margin:0;padding:0;min-width:0}
+fieldset.extras legend{padding:0;margin-bottom:6px;font-size:15px;font-weight:700}
+.chks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 16px}
+label.chk{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:500;cursor:pointer}
+label.chk input{flex:none;width:22px;height:22px;min-height:0;margin:0;padding:0;accent-color:var(--ui-accent)}
+label.chk small{margin-left:auto;opacity:.75;white-space:nowrap;font-size:14px}
+label.chk.incl{opacity:.55;cursor:default}
+label.chk.incl small{font-size:0}
+label.chk.incl small::after{content:"incluso";font-size:14px}
+@media(max-width:480px){.chks{grid-template-columns:1fr}}
+.quote{grid-column:1/-1;border:2px dashed currentColor;border-radius:var(--ui-radius,12px);padding:14px 18px}
+.quote-top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px}
+.quote-top span{font-weight:700}
+.quote output{font-family:var(--ui-display);font-size:30px;line-height:1.1}
+.quote ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px;font-size:15px}
+.quote li{display:flex;justify-content:space-between;gap:12px}
+.quote li::before{content:none !important}
+.quote p{margin:8px 0 0;font-size:13px;opacity:.75}
+form .send-note{grid-column:1/-1;margin:-6px 0 0;font-size:13px;opacity:.75;text-align:center}
+#msg{grid-column:1/-1;min-height:1.5em}
+#msg p{margin:0}
+#msg.error{color:var(--ui-err)}
+#msg a{display:inline-block;margin-top:6px;color:inherit;font-weight:700}
+#msg pre{margin:10px 0 0;padding:12px 14px;max-height:300px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:10px;background:rgba(127,127,127,.14);font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;color:inherit}
+
+/* booking section: keep heading + calendar beside the (taller) form */
+.book .wrap{align-items:start}
+@media(min-width:821px){.book .wrap>div:first-child{position:sticky;top:96px}}
